@@ -1,0 +1,10 @@
+:root { color-scheme: light; }
+body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; color: #1C2421; background: #F7F6F3; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.brand { color: #136A57; font-weight: 700; text-decoration: none; font-size: 20px; }
+nav a, .button { color: #136A57; }
+.card { background: #fff; border: 1px solid #E3EAE6; border-radius: 20px; padding: 16px; margin: 12px 0; }
+.button { display: inline-block; margin-top: 8px; font-weight: 600; }
+h1 { color: #136A57; font-size: 28px; line-height: 1.2; }
+.meta, footer { color: #5B6761; }
